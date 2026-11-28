@@ -1,9 +1,5 @@
 """
-title: Full-Text Analyzer
-author: local-user
-description: ScienceDirect·SpringerLink 도구가 내려받은 논문 본문(로컬 저장)에서 실험방법·처방/조성 비율·공정조건·표를 검색·추출·CSV 저장
-version: 1.0.0
-requirements:
+ScienceDirect·SpringerLink 도구가 내려받은 논문 본문(로컬 저장)에서 실험방법·처방/조성 비율·공정조건·표를 검색·추출·CSV 저장
 """
 
 # ---------------------------------------------------------------------------

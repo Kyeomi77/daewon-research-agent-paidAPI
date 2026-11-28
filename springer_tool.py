@@ -1,9 +1,5 @@
 """
-title: SpringerLink Search
-author: local-user
-description: Springer Nature API로 SpringerLink 논문 검색, 초록 조회, 구독 논문 본문(섹션·표) 추출, CSV 저장
-version: 2.0.0
-requirements: requests, beautifulsoup4
+Springer Nature API로 SpringerLink 논문 검색, 초록 조회, 구독 논문 본문(섹션·표) 추출, CSV 저장
 """
 
 # ---------------------------------------------------------------------------

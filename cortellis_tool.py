@@ -1,9 +1,5 @@
 """
-title: Cortellis Drug Search
-author: local-user
-description: Clarivate Cortellis API로 의약품 파이프라인(개발 단계, 적응증, 기전, 개발사) 검색, 상세 조회, 온톨로지 탐색, CSV 저장
-version: 1.0.0
-requirements: requests
+Clarivate Cortellis API로 의약품 파이프라인(개발 단계, 적응증, 기전, 개발사) 검색, 상세 조회, 온톨로지 탐색, CSV 저장
 """
 
 # ---------------------------------------------------------------------------

@@ -1,9 +1,5 @@
 """
-title: ScienceDirect Search
-author: local-user
-description: Elsevier ScienceDirect API로 논문 검색, 초록 조회, 구독 논문 본문(섹션·표) 추출, CSV 저장
-version: 2.0.0
-requirements: requests
+Elsevier ScienceDirect API로 논문 검색, 초록 조회, 구독 논문 본문(섹션·표) 추출, CSV 저장
 """
 
 # ---------------------------------------------------------------------------
