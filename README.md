@@ -1,5 +1,6 @@
-# 논문 본문 분석 · 의약품 파이프라인 검색 로컬 구축 가이드
-### ScienceDirect · SpringerLink · Cortellis × Open WebUI × Ollama (Windows 11)
+# 논문 본문 분석 · 의약품 논문 분석 
+# ScienceDirect · SpringerLink · Cortellis  
+# Open WebUI × Ollama (Windows 11)
 
 이 구성의  **구독 논문 본문 전체를 내려받아 실험방법·처방(조성)비율·표 내용을 검색하는 것**입니다.
 채팅창에 "이 논문들 실험방법에서 바인더 비율이랑 건조 온도 뽑아줘"라고 입력하면,
